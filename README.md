@@ -1,0 +1,1 @@
+# pengecekan-atribut-sekolah
